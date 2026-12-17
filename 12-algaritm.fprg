@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="12-algaritm"/>
+        <attribute name="authors" value="Erkinovv"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-10 04:25:36 "/>
+        <attribute name="created" value="RXJraW5vdnY7REVTS1RPUC1DM0xHR0xJOzIwMjYtMTItMTA7IjA0OjExOjMzICI7MzEwMQ=="/>
+        <attribute name="edited" value="RXJraW5vdnY7REVTS1RPUC1DM0xHR0xJOzIwMjYtMTItMTA7IjA0OjI1OjM2ICI7MTszMjE3"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <declare name="c" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <input variable="c"/>
+            <declare name="ac" type="Integer" array="False" size=""/>
+            <declare name="bc" type="Integer" array="False" size=""/>
+            <assign variable="ac" expression="c-a"/>
+            <assign variable="bc" expression="c-b"/>
+            <output expression="&quot;ac=&quot;&amp;ac" newline="True"/>
+            <output expression="&quot;bc=&quot;&amp;bc" newline="True"/>
+            <output expression="&quot;ac+bc=&quot;&amp;ac+bc" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
